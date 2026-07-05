@@ -35,7 +35,23 @@ Organisation experiencing 16.1% attrition rate — above healthy benchmark of 10
 IBM HR Analytics Employee Attrition Dataset — Kaggle
 
 1,470 employees | 35 variables
+
+# Dashboard Preview
+
+### Executive Summary
+![Executive Summary](screenshot_page1.png)
+
+### Deep Dive Analysis  
+![Deep Dive Analysis](screenshot_page2.png)
+
+## Files in this Repository
+| File | Description |
+|---|---|
+| IBM_HR_Dashboard_V1.xlsx | Excel analysis + charts |
+| HR_Attrition_PowerBI_V1.pbix | Interactive Power BI dashboard |
+| HR_Attrition_Dashboard_TechCorp.pdf | Exportable dashboard PDF |
+| HR_Attrition_Analysis_CaseStudy.docx | Full case study document |
+
 ## Author
 
 Manisa Behura | HR Analytics Professional | India
-
